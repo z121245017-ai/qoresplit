@@ -12,6 +12,7 @@ export default defineConfig(({ mode }) => {
     "/lcd": { target, changeOrigin: true, rewrite: (p: string) => p.replace(/^\/lcd/, "") },
   };
   return {
+    base: "./",
     plugins: [react()],
     server: { port: 5173, proxy },
     preview: { proxy },
