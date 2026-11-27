@@ -41,6 +41,10 @@ Splitting a 6-expense group bill normally requires up to `N × (N - 1)` ad-hoc r
 | **EVM Network** | Diana EVM (`chainId: 9800`, RPC: `https://evm-testnet.qore.host`) |
 | **REST LCD Proxy** | `/lcd` → `https://api-testnet.qore.host` (configured via Vite proxy) |
 | **PQC Precompile (`pqcKeyStatus`)** | `0x0000000000000000000000000000000000000a02` |
+| **QoreChain DevFest Page** | https://build.qorechain.io/p/qoresplit |
+| **Live Web Demo** | https://z121245017-ai.github.io/qoresplit/ |
+| **Narrated Demo Video (59.93s)** | https://raw.githubusercontent.com/z121245017-ai/qoresplit/main/docs/demo.mp4 |
+| **Verified QoreX Registration Proof TX** | `3EFA7ADD94556A52D136C894042560178A52EB28AB4C9E3C92C14EFCD4828D30` (`PQC_ACC: found=true`) |
 | **Live Diana Settlement TX Hash** | `[Pending live Diana tx broadcast]` (sample verified hybrid `MsgSend` inspectable in-app: `9947675B44D965C741AD3315A5BA98991243BA77A19B15079BBF1CB19BDC7939`) |
 | **Deployed `SplitLedger.sol` Address (Diana EVM 9800)** | `[Pending live Diana tx broadcast]` (deploy script ready at `contracts/script/DeploySplitLedger.s.sol`) |
 
