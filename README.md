@@ -128,9 +128,19 @@ forge test -vv
 node scripts/qa_capture.mjs
 ```
 
-### 5. Deploy `SplitLedger.sol` to Diana EVM (`9800`)
+### 5. 1-Command Local Diana EVM (`9800`) Deployment & Settlement Simulation (Judge Quick-Check)
 
-Open a QoreChain EVM authorization window first (via `@qorechain/evm`), then run:
+Judges can verify `DeploySplitLedger.s.sol` deployment, `eth_getCode`, `0x...0a02` (`pqcKeyStatus`) precompile attestation, zero-sum bill commitment, and 3-leg finalization against a local Anvil EVM (`chainId 9800`) in one command — zero wallet setup, faucet sign-in, or private keys required:
+
+```bash
+npm run demo:local-chain
+```
+
+### 6. Deploy `SplitLedger.sol` Live to Diana EVM (`9800`)
+
+> **Diana Testnet Faucet & EVM Window Note:** QoreChain's testnet faucet (`https://dashboard.qorechain.io/faucet`) requires interactive dashboard sign-in, and Diana's EVM ante handler requires an open `MsgOpenEVMWindow` signed by a PQC-registered QoreX wallet (`secp256k1 + ML-DSA-87`).
+
+Open a QoreChain EVM authorization window first (via QoreX / `@qorechain/evm`), then broadcast:
 
 ```bash
 cd contracts
